@@ -1,0 +1,5 @@
+{
+  "name": "TensorFlow - Tensor Geometry Tutor",
+  "description": "An interactive educational curriculum taking you from basic vectors to Riemann curvature, featuring live visualizations and an AI tutor.",
+  "requestFramePermissions": []
+}
